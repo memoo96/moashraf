@@ -1,0 +1,1262 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+  <title>Mohamed Ashraf — Senior Front-End Developer</title>
+  <meta name="description"
+    content="Portfolio of Mohamed Ashraf, a Senior Front-End Developer with 7+ years of experience bridging UI/UX design and front-end engineering to build responsive, accessible, high-performing web experiences.">
+  <meta name="keywords"
+    content="Mohamed Ashraf, Senior Front-End Developer, UI/UX Designer, HTML5, CSS3, JavaScript, React.js, Figma, Adobe XD, Giza, Egypt, Hard Task">
+  <meta name="author" content="Mohamed Ashraf">
+  <meta name="theme-color" content="#0A0A0A" id="meta-theme-color">
+
+  <!-- Open Graph / Social Metadata -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mohamed Ashraf — Senior Front-End Developer">
+  <meta property="og:description"
+    content="Bridging Design &amp; Technology to Build Exceptional Digital Experiences. 7+ years of experience, 80+ projects delivered across 6+ industries.">
+  <meta property="og:image" content="assets/images/profile.png">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Inline SVG Favicon (MA Monogram) -->
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A0A0A'/%3E%3Crect x='2' y='2' width='60' height='60' rx='12' fill='none' stroke='%233B82F6' stroke-width='2.5'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='800' font-size='26' letter-spacing='-1' fill='%23FFFFFF'%3EMA%3C/text%3E%3C/svg%3E">
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Prevent theme flash before initial paint -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('ma-portfolio-theme');
+        var theme = (saved === 'light' || saved === 'dark') ? saved : 'dark';
+        document.documentElement.setAttribute('data-theme', theme);
+        var metaTheme = document.getElementById('meta-theme-color');
+        if (metaTheme) {
+          metaTheme.setAttribute('content', theme === 'light' ? '#FFFFFF' : '#0A0A0A');
+        }
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Header & Sticky Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand-logo" aria-label="Mohamed Ashraf — Back to Home">
+        <span class="brand-monogram" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="36" height="36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="1" y="1" width="38" height="38" rx="9" stroke="currentColor" stroke-opacity="0.18"
+              stroke-width="1.5" />
+            <path d="M9.5 27.5V12.5H12.7L17.2 21.4L21.7 12.5H24.9V27.5H22.1V17.9L18.1 25.6H16.3L12.3 17.9V27.5H9.5Z"
+              fill="currentColor" />
+            <path
+              d="M26.2 27.5L29.6 12.5H32.2L35.6 27.5H32.8L32.1 24.1H29.7L29 27.5H26.2ZM30.1 21.7H31.7L30.9 17.4L30.1 21.7Z"
+              fill="var(--color-accent)" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Mohamed Ashraf</span>
+          <span class="brand-role">Front-End &amp; UI/UX</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link is-active" data-nav-link>Home</a></li>
+          <li><a href="#about" class="nav-link" data-nav-link>About</a></li>
+          <li><a href="#skills" class="nav-link" data-nav-link>Skills</a></li>
+          <li><a href="#projects" class="nav-link" data-nav-link>Projects</a></li>
+          <li><a href="#experience" class="nav-link" data-nav-link>Experience</a></li>
+          <li><a href="#services" class="nav-link" data-nav-link>Services</a></li>
+          <li><a href="#contact" class="nav-link" data-nav-link>Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to light mode"
+          aria-pressed="false" title="Toggle color theme">
+          <span class="theme-icon theme-icon--sun" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="4" />
+              <path
+                d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+            </svg>
+          </span>
+          <span class="theme-icon theme-icon--moon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+            </svg>
+          </span>
+        </button>
+
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu"
+          aria-expanded="false" aria-controls="mobile-drawer">
+          <span class="menu-toggle-bar"></span>
+          <span class="menu-toggle-bar"></span>
+          <span class="menu-toggle-bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+      <nav class="mobile-nav" aria-label="Mobile Navigation">
+        <ul class="mobile-nav-list">
+          <li><a href="#home" class="mobile-nav-link is-active" data-nav-link>Home</a></li>
+          <li><a href="#about" class="mobile-nav-link" data-nav-link>About</a></li>
+          <li><a href="#skills" class="mobile-nav-link" data-nav-link>Skills</a></li>
+          <li><a href="#projects" class="mobile-nav-link" data-nav-link>Projects</a></li>
+          <li><a href="#experience" class="mobile-nav-link" data-nav-link>Experience</a></li>
+          <li><a href="#services" class="mobile-nav-link" data-nav-link>Services</a></li>
+          <li><a href="#contact" class="mobile-nav-link" data-nav-link>Contact</a></li>
+        </ul>
+        <div class="mobile-drawer-meta">
+          <span class="availability-pill">
+            <span class="availability-dot" aria-hidden="true"></span>
+            Available for Remote &amp; On-site Opportunities
+          </span>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. Hero Section -->
+    <section class="hero section" id="home" aria-labelledby="hero-title">
+      <div class="hero-backdrop" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="availability-pill reveal" data-reveal>
+            <span class="availability-dot" aria-hidden="true"></span>
+            <span>Available for Remote &amp; On-site Opportunities</span>
+          </div>
+
+          <p class="hero-eyebrow reveal" data-reveal>Mohamed Ashraf — Giza, Egypt</p>
+
+          <h1 class="hero-title reveal" id="hero-title" data-reveal>
+            <span class="hero-title-role">Senior Front-End Developer</span>
+            <span class="hero-headline">Bridging Design &amp; Technology to Build <span class="text-accent">Exceptional
+                Digital Experiences.</span></span>
+          </h1>
+
+          <p class="hero-lead reveal" data-reveal>
+            I'm a Senior Front-End Developer with 7+ years of experience creating responsive, user-centered digital
+            experiences. Combining front-end engineering with UI/UX design expertise, I transform ideas and designs into
+            high-quality digital products that balance functionality, performance, and visual excellence.
+          </p>
+
+          <div class="hero-actions reveal" data-reveal>
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore My Work</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Let's Talk</span>
+            </a>
+          </div>
+
+          <dl class="hero-stats reveal" data-reveal aria-label="Career Highlights">
+            <div class="stat-item">
+              <dt class="stat-label">Years of Experience</dt>
+              <dd class="stat-value" data-counter="7" data-suffix="+">7+</dd>
+            </div>
+            <div class="stat-item">
+              <dt class="stat-label">Projects Delivered</dt>
+              <dd class="stat-value" data-counter="80" data-suffix="+">80+</dd>
+            </div>
+            <div class="stat-item">
+              <dt class="stat-label">Industries Served</dt>
+              <dd class="stat-value" data-counter="6" data-suffix="+">6+</dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Architectural Craft Overview Panel -->
+        <aside class="hero-panel reveal" data-reveal aria-label="Design and Engineering Workflow Summary">
+          <div class="craft-card">
+            <div class="craft-card-header">
+              <div class="craft-card-identity">
+                <span class="craft-kicker">End-to-End Product Craft</span>
+                <h2 class="craft-title">Design Thinking Meets Production Code</h2>
+              </div>
+              <span class="craft-badge">2019 – Present</span>
+            </div>
+
+            <ol class="craft-pipeline">
+              <li class="craft-step">
+                <span class="craft-step-index">01</span>
+                <div class="craft-step-body">
+                  <h3>Business Discovery</h3>
+                  <p>Understanding user needs, product goals, and technical constraints.</p>
+                </div>
+              </li>
+              <li class="craft-step">
+                <span class="craft-step-index">02</span>
+                <div class="craft-step-body">
+                  <h3>UI/UX Architecture</h3>
+                  <p>Designing intuitive user flows and interfaces in Figma &amp; Adobe XD.</p>
+                </div>
+              </li>
+              <li class="craft-step">
+                <span class="craft-step-index">03</span>
+                <div class="craft-step-body">
+                  <h3>Pixel-Perfect Engineering</h3>
+                  <p>Building responsive, accessible interfaces with HTML5, CSS3 &amp; JavaScript.</p>
+                </div>
+              </li>
+              <li class="craft-step">
+                <span class="craft-step-index">04</span>
+                <div class="craft-step-body">
+                  <h3>API &amp; Performance</h3>
+                  <p>Integrating REST APIs and optimizing speed, usability, and maintainability.</p>
+                </div>
+              </li>
+            </ol>
+
+            <div class="craft-card-footer">
+              <div class="craft-meta-item">
+                <span class="craft-meta-label">Current Role</span>
+                <span class="craft-meta-value">Hard Task</span>
+              </div>
+              <div class="craft-meta-item">
+                <span class="craft-meta-label">Work Model</span>
+                <span class="craft-meta-value">Remote &amp; On-site</span>
+              </div>
+              <div class="craft-meta-item">
+                <span class="craft-meta-label">English</span>
+                <span class="craft-meta-value">Very Good</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 2. About Me Section -->
+    <section class="about section section--alt" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header reveal" data-reveal>
+          <span class="section-eyebrow">01 / About Me</span>
+          <h2 class="section-title" id="about-heading">Combining UI/UX Clarity with Front-End Precision</h2>
+        </div>
+
+        <div class="about-layout">
+          <div class="about-media reveal" data-reveal>
+            <figure class="portrait-frame">
+              <div class="portrait-backdrop" aria-hidden="true"></div>
+              <img src="assets/images/profile.png"
+                alt="Portrait photograph of Mohamed Ashraf, Senior Front-End Developer" class="portrait-image"
+                width="800" height="800" loading="lazy">
+              <figcaption class="portrait-caption">
+                <div>
+                  <strong>Mohamed Ashraf</strong>
+                  <span>Senior Front-End Developer</span>
+                </div>
+                <span class="portrait-location">Giza, Egypt</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="about-body">
+            <div class="about-prose reveal" data-reveal>
+              <p>
+                I'm a Senior Front-End Developer with a strong background in Computer Science and Software Engineering.
+                Since 2019, I've been working at Hard Task, delivering digital solutions across multiple industries.
+              </p>
+              <p>
+                My expertise lies in combining UI/UX design and front-end development to create intuitive, responsive,
+                and visually consistent digital experiences.
+              </p>
+              <p>
+                I specialize in transforming Figma and Adobe XD designs into pixel-perfect interfaces, developing
+                websites and web applications from scratch, integrating APIs, and improving existing digital products.
+              </p>
+              <p>
+                Throughout my career, I've contributed to approximately 80 projects across healthcare, e-commerce,
+                education, government, real estate, and entertainment.
+              </p>
+              <p>
+                I enjoy solving complex problems, collaborating with creative teams, and building digital products that
+                deliver real value to users and businesses.
+              </p>
+            </div>
+
+            <div class="strengths-grid reveal" data-reveal>
+              <article class="strength-card">
+                <div class="strength-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m12 19 7-7 3 3-7 7-3-3z" />
+                    <path d="m18 13-1.5-7.5L2 2l3.5 14.5L13 18l5-5z" />
+                    <path d="m2 2 7.586 7.586" />
+                    <circle cx="11" cy="11" r="2" />
+                  </svg>
+                </div>
+                <h3>Design-to-Code Expertise</h3>
+                <p>Translating Figma and Adobe XD systems into faithful, pixel-accurate web interfaces.</p>
+              </article>
+
+              <article class="strength-card">
+                <div class="strength-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="3" width="20" height="14" rx="2" />
+                    <path d="M8 21h8M12 17v4" />
+                  </svg>
+                </div>
+                <h3>End-to-End Development</h3>
+                <p>Owning the journey from business requirements and UI/UX through REST API integration and launch.</p>
+              </article>
+
+              <article class="strength-card">
+                <div class="strength-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="5" y="2" width="14" height="20" rx="2" />
+                    <path d="M12 18h.01" />
+                  </svg>
+                </div>
+                <h3>Responsive Web Experiences</h3>
+                <p>Crafting fluid layouts that adapt seamlessly across mobile, tablet, laptop, and desktop viewports.
+                </p>
+              </article>
+
+              <article class="strength-card">
+                <div class="strength-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z" />
+                  </svg>
+                </div>
+                <h3>Performance Optimization</h3>
+                <p>Refining asset loading, markup structure, and interaction smoothness for fast user journeys.</p>
+              </article>
+
+              <article class="strength-card">
+                <div class="strength-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10" />
+                    <path d="m9 12 2 2 4-4" />
+                  </svg>
+                </div>
+                <h3>User-Centered Development</h3>
+                <p>Prioritizing clarity, accessibility, and intuitive interaction patterns in every product.</p>
+              </article>
+
+              <article class="strength-card">
+                <div class="strength-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                    <circle cx="9" cy="7" r="4" />
+                    <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                    <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                  </svg>
+                </div>
+                <h3>Cross-Functional Collaboration</h3>
+                <p>Partnering closely with designers, back-end engineers, and stakeholders to ship on schedule.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Technical Skills Section -->
+    <section class="skills section" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header reveal" data-reveal>
+          <span class="section-eyebrow">02 / Technical Skills</span>
+          <h2 class="section-title" id="skills-heading">Tools, Technologies &amp; Engineering Competencies</h2>
+          <p class="section-subtitle">
+            A focused stack spanning core front-end engineering, UI/UX design tools, and modern web standards.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Front-End Development -->
+          <article class="skill-card reveal" data-reveal>
+            <div class="skill-card-header">
+              <span class="skill-card-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6" />
+                  <polyline points="8 6 2 12 8 18" />
+                </svg>
+              </span>
+              <h3>Front-End Development</h3>
+            </div>
+            <ul class="skill-items">
+              <li class="skill-row">
+                <span class="skill-name">HTML5</span>
+                <span class="skill-tier skill-tier--advanced">Advanced</span>
+              </li>
+              <li class="skill-row">
+                <span class="skill-name">CSS3</span>
+                <span class="skill-tier skill-tier--advanced">Advanced</span>
+              </li>
+              <li class="skill-row">
+                <span class="skill-name">JavaScript (ES6+)</span>
+                <span class="skill-tier">Intermediate</span>
+              </li>
+              <li class="skill-row">
+                <span class="skill-name">React.js</span>
+                <span class="skill-tier">Intermediate</span>
+              </li>
+              <li class="skill-row">
+                <span class="skill-name">jQuery</span>
+                <span class="skill-tier">Intermediate</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Frameworks & Libraries -->
+          <article class="skill-card reveal" data-reveal>
+            <div class="skill-card-header">
+              <span class="skill-card-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                  <path d="M2 17l10 5 10-5" />
+                  <path d="M2 12l10 5 10-5" />
+                </svg>
+              </span>
+              <h3>Frameworks &amp; Libraries</h3>
+            </div>
+            <ul class="skill-tags-list">
+              <li class="skill-pill">Bootstrap</li>
+              <li class="skill-pill">Sass / SCSS</li>
+              <li class="skill-pill">Material UI</li>
+              <li class="skill-pill">Axios</li>
+            </ul>
+          </article>
+
+          <!-- Design & Creative Tools -->
+          <article class="skill-card reveal" data-reveal>
+            <div class="skill-card-header">
+              <span class="skill-card-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="13.5" cy="6.5" r=".5" fill="currentColor" />
+                  <circle cx="17.5" cy="10.5" r=".5" fill="currentColor" />
+                  <circle cx="8.5" cy="7.5" r=".5" fill="currentColor" />
+                  <circle cx="6.5" cy="12.5" r=".5" fill="currentColor" />
+                  <path
+                    d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z" />
+                </svg>
+              </span>
+              <h3>Design &amp; Creative Tools</h3>
+            </div>
+            <ul class="skill-items">
+              <li class="skill-row">
+                <span class="skill-name">Figma</span>
+                <span class="skill-tier skill-tier--advanced">Advanced</span>
+              </li>
+              <li class="skill-row">
+                <span class="skill-name">Adobe XD</span>
+                <span class="skill-tier skill-tier--advanced">Advanced</span>
+              </li>
+              <li class="skill-row">
+                <span class="skill-name">Adobe Photoshop</span>
+                <span class="skill-tier">Intermediate</span>
+              </li>
+              <li class="skill-row">
+                <span class="skill-name">Adobe Illustrator</span>
+                <span class="skill-tier">Intermediate</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Development Tools -->
+          <article class="skill-card reveal" data-reveal>
+            <div class="skill-card-header">
+              <span class="skill-card-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="18" cy="18" r="3" />
+                  <circle cx="6" cy="6" r="3" />
+                  <path d="M13 6h3a2 2 0 0 1 2 2v7" />
+                  <line x1="6" y1="9" x2="6" y2="21" />
+                </svg>
+              </span>
+              <h3>Development Tools</h3>
+            </div>
+            <ul class="skill-items">
+              <li class="skill-row">
+                <span class="skill-name">Git</span>
+                <span class="skill-tier skill-tier--advanced">Advanced</span>
+              </li>
+              <li class="skill-row">
+                <span class="skill-name">GitHub</span>
+                <span class="skill-tier skill-tier--advanced">Advanced</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- Technical Expertise Competency Matrix -->
+        <div class="competencies-panel reveal" data-reveal>
+          <div class="competencies-header">
+            <h3>Technical Expertise</h3>
+            <p>Core engineering practices applied across production websites and web applications.</p>
+          </div>
+          <ul class="competencies-grid">
+            <li class="competency-item">REST API Integration</li>
+            <li class="competency-item">State Management</li>
+            <li class="competency-item">Responsive Web Design</li>
+            <li class="competency-item">Pixel-Perfect Development</li>
+            <li class="competency-item">Performance Optimization</li>
+            <li class="competency-item">SEO Optimization</li>
+            <li class="competency-item">Web Accessibility (WCAG)</li>
+            <li class="competency-item">Clean Code</li>
+            <li class="competency-item">Design Patterns</li>
+            <li class="competency-item">Cross-Browser Compatibility</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Featured Projects Section -->
+    <section class="projects section section--alt" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header reveal" data-reveal>
+          <span class="section-eyebrow">03 / Featured Projects</span>
+          <h2 class="section-title" id="projects-heading">Selected Works</h2>
+          <p class="section-subtitle">
+            Selected platforms from approximately 80 completed projects, crafted end-to-end from UI/UX design in Figma
+            to front-end implementation in HTML5, CSS3, and JavaScript.
+          </p>
+        </div>
+
+        <!-- Primary Featured Grid (Prioritizing 4Mazad, Hard Task, and Esaal, followed by Med Dynamic and Drwazat Alsafat) -->
+        <div class="projects-grid">
+          <!-- Project 01: 4Mazad (Lead Priority Card) -->
+          <article class="project-card project-card--lead reveal" data-reveal>
+            <div class="project-media">
+              <img src="assets/images/projects/4mazad.jpg" alt="4Mazad digital auction platform interface preview"
+                class="project-image" width="808" height="632" loading="lazy">
+            </div>
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="project-category">Digital Auctions</span>
+                <span class="project-type">E-commerce / Auction Platform</span>
+              </div>
+              <h3 class="project-title">4Mazad</h3>
+              <p class="project-description">
+                A digital auction platform designed to provide users with an interactive online bidding experience. The
+                project focuses on presenting auction listings through a structured and engaging interface.
+              </p>
+              <p class="project-role"><strong>Role:</strong> UI/UX Design &amp; Front-End Development</p>
+              <ul class="project-tags" aria-label="Technologies used">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+                <li>Figma</li>
+              </ul>
+              <div class="project-actions">
+                <a href="https://4mazad.com/" target="_blank" rel="noopener noreferrer" class="btn btn-project">
+                  <span>View Project</span>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7M7 7h10v10" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 02: Hard Task -->
+          <article class="project-card project-card--featured reveal" data-reveal>
+            <div class="project-media">
+              <img src="assets/images/projects/hardtask.jpg"
+                alt="Hard Task corporate software development website interface preview" class="project-image"
+                width="808" height="632" loading="lazy">
+            </div>
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="project-category">Software Development</span>
+                <span class="project-type">Corporate Website</span>
+              </div>
+              <h3 class="project-title">Hard Task</h3>
+              <p class="project-description">
+                A professional corporate website representing a software development company, showcasing its services,
+                digital solutions, and brand identity through a modern and structured web experience.
+              </p>
+              <p class="project-role"><strong>Role:</strong> UI/UX Design &amp; Front-End Development</p>
+              <ul class="project-tags" aria-label="Technologies used">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+                <li>Figma</li>
+              </ul>
+              <div class="project-actions">
+                <a href="https://hardtask.com/" target="_blank" rel="noopener noreferrer" class="btn btn-project">
+                  <span>View Project</span>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7M7 7h10v10" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 03: Esaal -->
+          <article class="project-card project-card--featured reveal" data-reveal>
+            <div class="project-media">
+              <img src="assets/images/projects/esaal.jpg" alt="Esaal educational digital platform interface preview"
+                class="project-image" width="808" height="632" loading="lazy">
+            </div>
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="project-category">Education</span>
+                <span class="project-type">Educational Website</span>
+              </div>
+              <h3 class="project-title">Esaal</h3>
+              <p class="project-description">
+                An educational digital platform designed to deliver a structured online experience for learning-related
+                content and educational services.
+              </p>
+              <p class="project-role"><strong>Role:</strong> UI/UX Design &amp; Front-End Development</p>
+              <ul class="project-tags" aria-label="Technologies used">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+                <li>Figma</li>
+              </ul>
+              <div class="project-actions">
+                <a href="https://memoo96.github.io/esaal/" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-project">
+                  <span>View Project</span>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7M7 7h10v10" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 04: Med Dynamic -->
+          <article class="project-card reveal" data-reveal>
+            <div class="project-media">
+              <img src="assets/images/projects/med-dynamic.jpg"
+                alt="Med Dynamic healthcare website interface preview" class="project-image" width="808" height="632"
+                loading="lazy">
+            </div>
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="project-category">Healthcare</span>
+                <span class="project-type">Healthcare Website</span>
+              </div>
+              <h3 class="project-title">Med Dynamic</h3>
+              <p class="project-description">
+                A healthcare-focused website designed to present medical services and information through a clean,
+                accessible, and user-friendly interface.
+              </p>
+              <p class="project-role"><strong>Role:</strong> UI/UX Design &amp; Front-End Development</p>
+              <ul class="project-tags" aria-label="Technologies used">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+                <li>Figma</li>
+              </ul>
+              <div class="project-actions">
+                <a href="https://memoo96.github.io/med-dynamic/" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-project">
+                  <span>View Project</span>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7M7 7h10v10" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 05: Drwazat Alsafat -->
+          <article class="project-card reveal" data-reveal>
+            <div class="project-media">
+              <img src="assets/images/projects/drwazat-alsafat.jpg"
+                alt="Drwazat Alsafat real estate platform interface preview" class="project-image" width="808"
+                height="632" loading="lazy">
+            </div>
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="project-category">Real Estate</span>
+                <span class="project-type">Real Estate Platform</span>
+              </div>
+              <h3 class="project-title">Drwazat Alsafat</h3>
+              <p class="project-description">
+                A real estate digital platform designed to showcase property-related information through an organized
+                and responsive browsing experience.
+              </p>
+              <p class="project-role"><strong>Role:</strong> UI/UX Design &amp; Front-End Development</p>
+              <ul class="project-tags" aria-label="Technologies used">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+                <li>Figma</li>
+              </ul>
+              <div class="project-actions">
+                <a href="https://drwazaq8.com/" target="_blank" rel="noopener noreferrer" class="btn btn-project">
+                  <span>View Project</span>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7M7 7h10v10" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Additional Projects -->
+        <div class="more-projects reveal" data-reveal>
+          <div class="more-projects-header">
+            <div>
+              <span class="more-projects-kicker">Additional Projects</span>
+              <h3>More Web Implementations</h3>
+            </div>
+            <button type="button" class="btn btn-secondary btn-sm" id="toggle-more-projects" aria-expanded="true"
+              aria-controls="more-projects-grid">
+              <span>Hide Additional Projects</span>
+            </button>
+          </div>
+
+          <div class="more-projects-grid" id="more-projects-grid">
+            <article class="mini-project-card">
+              <div class="mini-project-top">
+                <span class="project-category">Real Estate / Education</span>
+                <span class="mini-project-index">06</span>
+              </div>
+              <h4>Real Estate Academy</h4>
+              <p>An online educational portal focused on structured real estate training content and responsive user
+                navigation.</p>
+              <div class="mini-project-footer">
+                <ul class="project-tags" aria-label="Technologies used">
+                  <li>HTML5</li>
+                  <li>CSS3</li>
+                  <li>JavaScript</li>
+                </ul>
+                <a href="https://memoo96.github.io/real-estate-academy/" target="_blank" rel="noopener noreferrer"
+                  class="mini-project-link">
+                  <span>View Project</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7M7 7h10v10" />
+                  </svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="mini-project-card">
+              <div class="mini-project-top">
+                <span class="project-category">Digital Web Platform</span>
+                <span class="mini-project-index">07</span>
+              </div>
+              <h4>Alkuwaityah</h4>
+              <p>A responsive front-end web implementation built for structured content presentation and cross-device
+                readability.</p>
+              <div class="mini-project-footer">
+                <ul class="project-tags" aria-label="Technologies used">
+                  <li>HTML5</li>
+                  <li>CSS3</li>
+                  <li>JavaScript</li>
+                </ul>
+                <a href="https://memoo96.github.io/alkuwaityah/" target="_blank" rel="noopener noreferrer"
+                  class="mini-project-link">
+                  <span>View Project</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7M7 7h10v10" />
+                  </svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="mini-project-card">
+              <div class="mini-project-top">
+                <span class="project-category">Service Web Platform</span>
+                <span class="mini-project-index">08</span>
+              </div>
+              <h4>Vchanic</h4>
+              <p>A service-oriented web interface designed with clear layout hierarchy, responsive grids, and intuitive
+                user flows.</p>
+              <div class="mini-project-footer">
+                <ul class="project-tags" aria-label="Technologies used">
+                  <li>HTML5</li>
+                  <li>CSS3</li>
+                  <li>JavaScript</li>
+                </ul>
+                <a href="https://memoo96.github.io/vchanic/" target="_blank" rel="noopener noreferrer"
+                  class="mini-project-link">
+                  <span>View Project</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7M7 7h10v10" />
+                  </svg>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Professional Experience Section -->
+    <section class="experience section" id="experience" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section-header reveal" data-reveal>
+          <span class="section-eyebrow">04 / Experience</span>
+          <h2 class="section-title" id="experience-heading">Professional Journey</h2>
+        </div>
+
+        <div class="experience-layout">
+          <!-- Vertical Experience Timeline -->
+          <div class="timeline reveal" data-reveal>
+            <article class="timeline-item">
+              <div class="timeline-marker" aria-hidden="true">
+                <span class="timeline-dot"></span>
+              </div>
+              <div class="timeline-card">
+                <div class="timeline-header">
+                  <div>
+                    <h3 class="timeline-role">Senior Front-End Developer</h3>
+                    <p class="timeline-company">Hard Task</p>
+                  </div>
+                  <div class="timeline-meta">
+                    <span class="timeline-duration">2019 – Present</span>
+                    <span class="timeline-location">Giza, Egypt</span>
+                  </div>
+                </div>
+
+                <p class="timeline-summary">
+                  Working as a Senior Front-End Developer, independently handling front-end development while
+                  collaborating closely with the design team to deliver high-quality digital products.
+                </p>
+
+                <h4 class="timeline-subheading">Key Responsibilities</h4>
+                <ul class="responsibilities-list">
+                  <li>Developing responsive websites and web applications from scratch.</li>
+                  <li>Designing and implementing user interfaces based on project requirements.</li>
+                  <li>Translating Figma and Adobe XD designs into pixel-perfect, functional interfaces.</li>
+                  <li>Building dashboards, admin panels, e-commerce websites, and landing pages.</li>
+                  <li>Integrating REST APIs and implementing interactive front-end functionality.</li>
+                  <li>Maintaining and optimizing existing websites.</li>
+                  <li>Improving website performance and user experience.</li>
+                  <li>Delivering complex projects within defined deadlines.</li>
+                </ul>
+
+                <div class="industries-block">
+                  <h4 class="timeline-subheading">Industries Served</h4>
+                  <ul class="industries-list">
+                    <li>Healthcare</li>
+                    <li>E-commerce</li>
+                    <li>Education</li>
+                    <li>Government</li>
+                    <li>Real Estate</li>
+                    <li>Entertainment</li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Professional Contributions Subsection -->
+          <aside class="contributions-card reveal" data-reveal aria-labelledby="contributions-heading">
+            <span class="contributions-kicker">Impact &amp; Delivery</span>
+            <h3 class="contributions-title" id="contributions-heading">Professional Contributions</h3>
+            <p class="contributions-intro">
+              Consistent engineering and design contributions delivered across multi-industry production projects at
+              Hard Task.
+            </p>
+            <ul class="contributions-list">
+              <li>
+                <span class="contribution-bullet" aria-hidden="true"></span>
+                <span>Contributed to approximately 80 projects.</span>
+              </li>
+              <li>
+                <span class="contribution-bullet" aria-hidden="true"></span>
+                <span>Improved website loading performance.</span>
+              </li>
+              <li>
+                <span class="contribution-bullet" aria-hidden="true"></span>
+                <span>Reduced front-end development time.</span>
+              </li>
+              <li>
+                <span class="contribution-bullet" aria-hidden="true"></span>
+                <span>Enhanced user experience and interface consistency.</span>
+              </li>
+              <li>
+                <span class="contribution-bullet" aria-hidden="true"></span>
+                <span>Delivered large-scale projects within scheduled deadlines.</span>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Education & Certifications Section -->
+    <section class="education section section--alt" id="education" aria-labelledby="education-heading">
+      <div class="container">
+        <div class="section-header reveal" data-reveal>
+          <span class="section-eyebrow">05 / Education &amp; Credentials</span>
+          <h2 class="section-title" id="education-heading">Education &amp; Certifications</h2>
+        </div>
+
+        <div class="credentials-grid">
+          <!-- Academic Degree -->
+          <article class="credential-card credential-card--degree reveal" data-reveal>
+            <div class="credential-badge" aria-hidden="true">
+              <span>CS</span>
+            </div>
+            <div class="credential-body">
+              <span class="credential-label">Bachelor's Degree</span>
+              <h3>Computer Science</h3>
+              <p class="credential-institution">Software Engineering Department</p>
+              <p class="credential-meta">Graduation Year: 2018</p>
+            </div>
+          </article>
+
+          <!-- Certification 1: Udacity -->
+          <article class="credential-card reveal" data-reveal>
+            <div class="credential-badge" aria-hidden="true">
+              <span>U</span>
+            </div>
+            <div class="credential-body">
+              <span class="credential-label">Certification</span>
+              <h3>Front-End Web Developer Nanodegree</h3>
+              <p class="credential-institution">Udacity</p>
+            </div>
+          </article>
+
+          <!-- Certification 2: NTL / MCIT -->
+          <article class="credential-card reveal" data-reveal>
+            <div class="credential-badge" aria-hidden="true">
+              <span>MCIT</span>
+            </div>
+            <div class="credential-body">
+              <span class="credential-label">Professional Training</span>
+              <h3>Next Technology Leaders (NTL)</h3>
+              <p class="credential-institution">Ministry of Communications and Information Technology (MCIT)</p>
+              <p class="credential-meta">Program Duration: 6 Months</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Professional Services Section -->
+    <section class="services section" id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-header reveal" data-reveal>
+          <span class="section-eyebrow">06 / Services</span>
+          <h2 class="section-title" id="services-heading">How I Can Help Your Product</h2>
+          <p class="section-subtitle">
+            Focused front-end engineering and UI/UX services tailored for digital teams, agencies, and growing
+            businesses.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal" data-reveal>
+            <div class="service-top">
+              <span class="service-number">01</span>
+              <span class="service-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6" />
+                  <polyline points="8 6 2 12 8 18" />
+                </svg>
+              </span>
+            </div>
+            <h3>Front-End Development</h3>
+            <p>Building modern, responsive, and high-performance websites and web applications using HTML, CSS, and
+              JavaScript.</p>
+          </article>
+
+          <article class="service-card reveal" data-reveal>
+            <div class="service-top">
+              <span class="service-number">02</span>
+              <span class="service-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="18" height="18" rx="2" />
+                  <path d="M3 9h18M9 21V9" />
+                </svg>
+              </span>
+            </div>
+            <h3>UI/UX Design &amp; Implementation</h3>
+            <p>Creating user-centered interfaces and transforming Figma and Adobe XD designs into pixel-perfect web
+              experiences.</p>
+          </article>
+
+          <article class="service-card reveal" data-reveal>
+            <div class="service-top">
+              <span class="service-number">03</span>
+              <span class="service-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 20V10M18 20V4M6 20v-4" />
+                </svg>
+              </span>
+            </div>
+            <h3>Website Optimization</h3>
+            <p>Improving website performance, responsiveness, accessibility, and overall user experience.</p>
+          </article>
+
+          <article class="service-card reveal" data-reveal>
+            <div class="service-top">
+              <span class="service-number">04</span>
+              <span class="service-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path
+                    d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
+                </svg>
+              </span>
+            </div>
+            <h3>Website Development &amp; Maintenance</h3>
+            <p>Developing websites from scratch, maintaining existing applications, and implementing ongoing
+              improvements.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Career Objective Section -->
+    <section class="objective section section--alt" id="objective" aria-labelledby="objective-heading">
+      <div class="container">
+        <div class="objective-card reveal" data-reveal>
+          <span class="section-eyebrow" id="objective-heading">07 / Career Objective</span>
+          <blockquote class="objective-quote">
+            “My goal is to continue building meaningful digital experiences by combining
+            <span class="text-accent">strong front-end engineering</span> with
+            <span class="text-accent">thoughtful UI/UX design</span>. I aim to contribute to innovative products, solve
+            complex challenges, and deliver
+            <span class="text-accent">scalable, accessible, and high-performing web solutions</span>
+            that create <span class="text-accent">measurable value for users and businesses</span>.”
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Contact Section -->
+    <section class="contact section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-info reveal" data-reveal>
+            <span class="section-eyebrow">08 / Contact</span>
+            <h2 class="section-title" id="contact-heading">Have a Project in Mind? Let's Build Something Great.</h2>
+            <p class="contact-lead">
+              I'm always interested in connecting with creative teams, ambitious businesses, and professionals who value
+              great digital experiences.
+            </p>
+
+            <div class="contact-details">
+              <div class="contact-method">
+                <span class="contact-method-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="20" height="16" x="2" y="4" rx="2" />
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                  </svg>
+                </span>
+                <div class="contact-method-body">
+                  <span class="contact-method-label">Email</span>
+                  <a href="mailto:mohamedashraf129.ma@gmail.com"
+                    class="contact-method-value">mohamedashraf129.ma@gmail.com</a>
+                </div>
+                <button type="button" class="copy-btn" id="copy-email-btn" data-copy="mohamedashraf129.ma@gmail.com"
+                  aria-label="Copy email address">
+                  Copy
+                </button>
+              </div>
+
+              <div class="contact-method">
+                <span class="contact-method-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                  </svg>
+                </span>
+                <div class="contact-method-body">
+                  <span class="contact-method-label">WhatsApp</span>
+                  <a href="https://wa.me/201069950366" target="_blank" rel="noopener noreferrer"
+                    class="contact-method-value">01069950366</a>
+                </div>
+              </div>
+
+              <div class="contact-method">
+                <span class="contact-method-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                </span>
+                <div class="contact-method-body">
+                  <span class="contact-method-label">Location &amp; Availability</span>
+                  <span class="contact-method-value">Giza, Egypt · Remote &amp; On-site</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="social-links" aria-label="Social Media Profiles">
+              <a href="https://www.linkedin.com/in/mohamed-ashraf-ux/" target="_blank" rel="noopener noreferrer"
+                class="social-pill">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                  <rect width="4" height="12" x="2" y="9" />
+                  <circle cx="4" cy="4" r="2" />
+                </svg>
+                <span>LinkedIn</span>
+              </a>
+              <a href="https://github.com/memoo96" target="_blank" rel="noopener noreferrer" class="social-pill">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path
+                    d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+                  <path d="M9 18c-4.51 2-5-2-7-2" />
+                </svg>
+                <span>GitHub</span>
+              </a>
+              <a href="https://www.behance.net/mohamedash77c1" target="_blank" rel="noopener noreferrer"
+                class="social-pill">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M3 6h5.5a2.5 2.5 0 0 1 0 5H3V6Z" />
+                  <path d="M3 11h6a2.75 2.75 0 0 1 0 5.5H3V11Z" />
+                  <path d="M14.5 7.5h4.5" />
+                  <path d="M21 13.5a3.5 3.5 0 1 0-1.05 2.5" />
+                  <path d="M14 13.5h7" />
+                </svg>
+                <span>Behance</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Contact Form (Client-side Validation + Honest Mailto Draft Fallback) -->
+          <div class="contact-form-card reveal" data-reveal>
+            <form class="contact-form" id="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="full-name">Full Name</label>
+                  <input type="text" id="full-name" name="fullName" autocomplete="name" placeholder="Your full name"
+                    required>
+                  <span class="field-error" id="error-full-name" role="alert"></span>
+                </div>
+
+                <div class="form-field">
+                  <label for="email-address">Email Address</label>
+                  <input type="email" id="email-address" name="email" autocomplete="email" placeholder="you@example.com"
+                    required>
+                  <span class="field-error" id="error-email-address" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" placeholder="Project inquiry or collaboration" required>
+                <span class="field-error" id="error-subject" role="alert"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5"
+                  placeholder="Tell me about your project, timeline, or how we can work together..."
+                  required></textarea>
+                <span class="field-error" id="error-message" role="alert"></span>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary btn-full">
+                  <span>Prepare Email Message</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m22 2-7 20-4-9-9-4Z" />
+                    <path d="M22 2 11 13" />
+                  </svg>
+                </button>
+                <p class="form-note">
+                  Static portfolio notice: submitting validates your details and prepares a pre-filled email draft in
+                  your default mail client (no backend server is configured).
+                </p>
+              </div>
+
+              <div class="form-status" id="form-status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="brand-logo brand-logo--footer" aria-label="Mohamed Ashraf — Home">
+          <span class="brand-monogram" aria-hidden="true">
+            <svg viewBox="0 0 40 40" width="32" height="32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="1" y="1" width="38" height="38" rx="9" stroke="currentColor" stroke-opacity="0.18"
+                stroke-width="1.5" />
+              <path d="M9.5 27.5V12.5H12.7L17.2 21.4L21.7 12.5H24.9V27.5H22.1V17.9L18.1 25.6H16.3L12.3 17.9V27.5H9.5Z"
+                fill="currentColor" />
+              <path
+                d="M26.2 27.5L29.6 12.5H32.2L35.6 27.5H32.8L32.1 24.1H29.7L29 27.5H26.2ZM30.1 21.7H31.7L30.9 17.4L30.1 21.7Z"
+                fill="var(--color-accent)" />
+            </svg>
+          </span>
+          <span>Mohamed Ashraf — Senior Front-End Developer</span>
+        </a>
+        <p class="footer-copyright">&copy; <span id="current-year">2026</span> Mohamed Ashraf. All Rights Reserved.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/mohamed-ashraf-ux/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/memoo96" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.behance.net/mohamedash77c1" target="_blank" rel="noopener noreferrer">Behance</a>
+        <a href="mailto:mohamedashraf129.ma@gmail.com">Email</a>
+        <a href="#home" class="back-to-top" id="back-to-top">
+          <span>Back to Top</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m18 15-6-6-6 6" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js" defer></script>
+</body>
+
+</html>
